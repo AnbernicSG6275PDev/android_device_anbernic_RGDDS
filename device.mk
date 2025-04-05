@@ -10,9 +10,14 @@ PRODUCT_AAPT_PREF_CONFIG := xhdpi
 TARGET_SCREEN_WIDTH := 1200
 TARGET_SCREEN_HEIGHT := 720
 
+# Lights
+PRODUCT_PACKAGES += \
+    android.hardware.light-service.lineage
+
 # Overlay
 PRODUCT_PACKAGES += \
     Frameworks-RGDDS-Overlay \
+    LineageSDK-RGDDS-Overlay \
     LineageSettings-RGDDS-Overlay
 
 $(call inherit-product, hardware/anbernic/overlay/dualscreen/dualscreen.mk)
