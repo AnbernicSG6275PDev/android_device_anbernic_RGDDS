@@ -1,0 +1,6 @@
+[
+  {
+    "repository": "android_device_anbernic_sg6275p-common",
+    "target_path": "device/anbernic/sg6275p-common"
+  }
+]

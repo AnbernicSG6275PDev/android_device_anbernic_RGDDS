@@ -1,0 +1,12 @@
+#
+# SPDX-FileCopyrightText: The LineageOS Project
+# SPDX-License-Identifier: Apache-2.0
+#
+
+DEVICE_PATH := device/anbernic/RGDDS
+
+# Include the common OEM chipset BoardConfig.
+include device/anbernic/sg6275p-common/BoardConfigCommon.mk
+
+# Include the proprietary files BoardConfig.
+include vendor/anbernic/RGDDS/BoardConfigVendor.mk
