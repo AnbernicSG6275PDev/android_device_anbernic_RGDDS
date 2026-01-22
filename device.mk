@@ -10,6 +10,11 @@ PRODUCT_AAPT_PREF_CONFIG := xhdpi
 TARGET_SCREEN_WIDTH := 1200
 TARGET_SCREEN_HEIGHT := 720
 
+# Overlay
+PRODUCT_PACKAGES += \
+    Frameworks-RGDDS-Overlay \
+    LineageSettings-RGDDS-Overlay
+
 # Soong namespaces
 PRODUCT_SOONG_NAMESPACES += \
     $(LOCAL_PATH)
