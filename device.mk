@@ -10,6 +10,13 @@ PRODUCT_AAPT_PREF_CONFIG := xhdpi
 TARGET_SCREEN_WIDTH := 1200
 TARGET_SCREEN_HEIGHT := 720
 
+# Overlay
+PRODUCT_PACKAGES += \
+    Frameworks-RGDDS-Overlay \
+    LineageSettings-RGDDS-Overlay
+
+$(call inherit-product, hardware/anbernic/overlay/dualscreen/dualscreen.mk)
+
 # Soong namespaces
 PRODUCT_SOONG_NAMESPACES += \
     $(LOCAL_PATH)
