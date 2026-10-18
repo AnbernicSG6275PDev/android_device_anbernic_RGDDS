@@ -1,2 +1,9 @@
 # Bluetooth
 bluetooth.device.default_name=RG DDS
+
+# Display
+debug.sf.ignore_hwc_physical_display_orientation=true
+ro.surface_flinger.primary_display_orientation=ORIENTATION_270
+
+# Sensors
+ro.vendor.sensors.orientation=ORIENTATION_90
